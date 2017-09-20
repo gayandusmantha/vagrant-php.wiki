@@ -1,0 +1,15 @@
+Inside virtual machine  type `mysql` to login as a root user
+
+Create new User 
+`CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
+
+Give Privileges to user 
+`GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`
+
+Update previlages
+`FLUSH PRIVILEGES;`
+
+
+Import sql command 
+`source /var/www/html/gib_gib.sql`
+
