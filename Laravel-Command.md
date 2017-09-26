@@ -11,3 +11,14 @@ Create new Controller : php artisan make:controller ClientController
 
 Create new model with database migrant : php artisan make:model Modelname -m
 
+Artisian Tinker 
+ - php artisan tinker 
+ - namespace App;
+ - $client = new Client();
+ - $client->all();
+ - $client->where('id',1)->get()
+
+ - $client->insert([
+      'name' => 'gayan gona',
+       'email' => 'manika@email.com'
+]}
